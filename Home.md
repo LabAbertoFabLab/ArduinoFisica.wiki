@@ -5,7 +5,7 @@ Documentação sobre a experimentação e utilização do KIT SEEED para a organ
 
 # Lista de atividade
 
-## [jogo] jogo
+## jogo
 ## Intensidade do Som
 ## Velocidade do som
 ## Medição da Aceleração gravitica
