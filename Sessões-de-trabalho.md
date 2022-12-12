@@ -1,9 +1,13 @@
 #  Tarefas a fazer
 
 [] - Preparar sessões com detalhe;
+
 [] - preparar código para a tarde da sessão 2;
+
 [] - Preparar KIT com o SONAR, com o SERVO 8g e jumpers;
+
 [] - Distribuir ZIP com documentos básicos (caso não haja internet);
+
 [] - Elaborar grelha de avaliação.
 
 # Sessão 1, 11 jan., 15-18h
