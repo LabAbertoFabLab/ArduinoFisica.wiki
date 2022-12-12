@@ -1,13 +1,9 @@
 #  Tarefas a fazer
 
 [] - Preparar sessões com detalhe;
-
 [] - preparar código para a tarde da sessão 2;
-
 [] - Preparar KIT com o SONAR, com o SERVO 8g e jumpers;
-
 [] - Distribuir ZIP com documentos básicos (caso não haja internet);
-
 [] - Elaborar grelha de avaliação.
 
 # Sessão 1, 11 jan., 15-18h
@@ -85,12 +81,7 @@ Resumo: Desenvolvimento do Projeto; Networking;
 
 |hora|Atividade|OBS|
 |---|---|---|
-|10|Microcontrolador; Programação condicional e sequencial
-Comunicação Serial, I2C, BT, WIFI
-Diferença entre processador e microcontrolador;
-Apresentação do que vou fazer?
-Comunicação: Como e o quê? ver vídeo Tedx referências
-||
+|10|Microcontrolador; Programação condicional e sequencial; Comunicação Serial, I2C, BT, WIFI; Diferença entre processador e microcontrolador; Apresentação do que vou fazer? Comunicação: Como e o quê? ver vídeo Tedx referências||
 |11h|Desenvolvimento do projeto||
 |14|desenvolvimento do projeto: testar apresentação||
 |15h|Networking||
