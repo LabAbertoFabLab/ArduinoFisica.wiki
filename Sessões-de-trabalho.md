@@ -98,6 +98,21 @@ Resumo:
 
 |hora|Atividade|OBS|
 |---|---|---|
-||||
+|Avaliação|Domínio dos conteúdos da formação; Apresentação; Aplicabilidade|ver categorias|
 
 Comentário:
+|Domínio dos conteúdos da formação|Apresentação	| Aplicabilidade |
+|---|---|---|
+|Usa sensores e actuadores
+Progr. sequencial
+Progr. Condicional
+Utiliza Bibliotecas
+Integra "DISPLAY"|Muito incompleta
+O que fez?
+Problemas?
+O que vou fazer?
+Completa|Não refere
+Contexto
+Objetivos
+Procedimento
+Ligações a outros saberes|
