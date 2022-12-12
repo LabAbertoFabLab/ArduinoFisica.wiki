@@ -107,12 +107,4 @@ Comentário:
 Progr. sequencial
 Progr. Condicional
 Utiliza Bibliotecas
-Integra "DISPLAY"|Muito incompleta
-O que fez?
-Problemas?
-O que vou fazer?
-Completa|Não refere
-Contexto
-Objetivos
-Procedimento
-Ligações a outros saberes|
+Integra "DISPLAY"| Muito incompleta; O que fez? Problemas? O que vou fazer? Completa|Não refere;Contexto;Objetivos;Procedimento; Ligações a outros saberes|
